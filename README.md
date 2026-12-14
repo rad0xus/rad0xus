@@ -1,3 +1,3 @@
-[https://rad0xus.gitbook.io/rad0xus-notes](https://rad0xus.gitbook.io/rad0xus-notes)
+[blogs and security research](https://rad0xus.github.io)
 
-[https://rad0xus.github.io](https://rad0xus.github.io)
+[notes and cool stuffs](https://rad0xus.gitbook.io/rad0xus-notes)
